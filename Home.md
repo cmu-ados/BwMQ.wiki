@@ -11,3 +11,13 @@ Welcome to the BwMQ wiki!
 
 
 [FaSST: Fast, Scalable and Simple Distributed Transactions with Two-sided (RDMA) Datagram RPCs](https://www.cs.cmu.edu/~dga/papers/fasst_osdi.pdf)
+
+
+## Streaming Systems
+[Streaming Systems](http://streamingsystems.net/)
+
+[ZeroMQ](http://zeromq.org/)
+
+[MillWheel: Fault-Tolerant Stream Processing at Internet Scale](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/41378.pdf)
+
+TODO: Kafka, RabbitMQ, ActiveMQ, Open Message Queue
